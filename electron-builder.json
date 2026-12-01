@@ -1,0 +1,29 @@
+{
+  "appId": "ai.byte.desktop",
+  "productName": "Byte AI",
+  "copyright": "Copyright © 2026 ByteForge",
+  "directories": { "output": "installer-output" },
+  "artifactName": "Byte AI Installer.${ext}",
+  "win": {
+    "target": [{ "target": "nsis", "arch": ["x64"] }],
+    "icon": "icon.ico",
+    "signAndEditExecutable": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": "always",
+    "createStartMenuShortcut": true,
+    "shortcutName": "Byte AI",
+    "deleteAppDataOnUninstall": false,
+    "runAfterFinish": true,
+    "installerIcon": "icon.ico",
+    "installerSidebar": "installer/sidebar.bmp",
+    "uninstallerSidebar": "installer/sidebar.bmp",
+    "uninstallerIcon": "icon.ico",
+    "include": "installer/custom.nsh",
+    "installerLanguages": ["ru_RU", "en_US"],
+    "language": "1049"
+  }
+}
