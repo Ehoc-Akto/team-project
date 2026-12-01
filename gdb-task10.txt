@@ -1,0 +1,11 @@
+set breakpoint pending on
+break main
+run
+next
+next
+print a
+print b
+print result
+next
+info breakpoints
+quit
