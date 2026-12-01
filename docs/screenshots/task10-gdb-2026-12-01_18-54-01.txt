@@ -1,0 +1,30 @@
+﻿Breakpoint 1 at 0x140001512: file task10-cpp.cpp, line 10.
+[New Thread 9844.0x2904 (id 2)]
+[New Thread 9844.0x68c (id 3)]
+[New Thread 9844.0x222c (id 4)]
+To enable execution of this file add
+	add-auto-load-safe-path C:/msys64/ucrt64/bin/libstdc++-6.dll-gdb.py
+line to your configuration file "C:\Users\Lotos/.config/gdb/gdbinit".
+To completely disable this security protection add
+	set auto-load safe-path /
+line to your configuration file "C:\Users\Lotos/.config/gdb/gdbinit".
+For more information about this security protection see the
+"Auto-loading safe path" section in the GDB manual.  E.g., run from the shell:
+	info "(gdb)Auto-loading safe path"
+
+Thread 1 hit Breakpoint 1, main () at task10-cpp.cpp:10
+10	    int a = 20;
+11	    int b = 22;
+12	    int result = add(a, b);
+$1 = 20
+$2 = 22
+$3 = 0
+13	    std::cout << "Result: " << result << std::endl;
+Num     Type           Disp Enb Address            What
+1       breakpoint     keep y   0x00007ff61b601512 in main() at task10-cpp.cpp:10
+	breakpoint already hit 1 time
+A debugging session is active.
+
+	Inferior 1 [process 9844] will be killed.
+
+Quit anyway? (y or n) [answered Y; input not from terminal]

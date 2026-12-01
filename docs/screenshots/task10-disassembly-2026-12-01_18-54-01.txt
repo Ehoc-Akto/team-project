@@ -1,0 +1,47 @@
+﻿
+> 00000001400014e0 <_Z3addii>:
+     1400014e0:	55                   	push   rbp
+     1400014e1:	48 89 e5             	mov    rbp,rsp
+     1400014e4:	48 83 ec 10          	sub    rsp,0x10
+     1400014e8:	89 4d 10             	mov    DWORD PTR [rbp+0x10],ecx
+     1400014eb:	89 55 18             	mov    DWORD PTR [rbp+0x18],edx
+     1400014ee:	8b 55 10             	mov    edx,DWORD PTR [rbp+0x10]
+     1400014f1:	8b 45 18             	mov    eax,DWORD PTR [rbp+0x18]
+     1400014f4:	01 d0                	add    eax,edx
+     1400014f6:	89 45 fc             	mov    DWORD PTR [rbp-0x4],eax
+     1400014f9:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     1400014fc:	48 83 c4 10          	add    rsp,0x10
+     140001500:	5d                   	pop    rbp
+     140001501:	c3                   	ret
+  
+> 0000000140001502 <main>:
+     140001502:	55                   	push   rbp
+     140001503:	53                   	push   rbx
+     140001504:	48 83 ec 68          	sub    rsp,0x68
+     140001508:	48 8d 6c 24 60       	lea    rbp,[rsp+0x60]
+     14000150d:	e8 fe 01 00 00       	call   140001710 <__main>
+     140001512:	c7 45 fc 14 00 00 00 	mov    DWORD PTR [rbp-0x4],0x14
+     140001519:	c7 45 f8 16 00 00 00 	mov    DWORD PTR [rbp-0x8],0x16
+     140001520:	8b 55 f8             	mov    edx,DWORD PTR [rbp-0x8]
+     140001523:	8b 45 fc             	mov    eax,DWORD PTR [rbp-0x4]
+     140001526:	89 c1                	mov    ecx,eax
+     140001528:	e8 b3 ff ff ff       	call   1400014e0 <_Z3addii>
+     14000152d:	89 45 f4             	mov    DWORD PTR [rbp-0xc],eax
+     140001530:	48 8d 15 0b 2b 00 00 	lea    rdx,[rip+0x2b0b]        # 140004042 <.rdata+0x32>
+     140001537:	48 8b 05 f2 2c 00 00 	mov    rax,QWORD PTR [rip+0x2cf2]        # 140004230 <__f
+u0__ZSt4cout>
+     14000153e:	48 89 c1             	mov    rcx,rax
+     140001541:	e8 da 00 00 00       	call   140001620 <_ZStlsISt11char_traitsIcEERSt13basic_os
+treamIcT_ES5_PKc>
+     140001546:	48 89 c1             	mov    rcx,rax
+     140001549:	8b 45 f4             	mov    eax,DWORD PTR [rbp-0xc]
+     14000154c:	89 c2                	mov    edx,eax
+     14000154e:	e8 f5 00 00 00       	call   140001648 <_ZNSolsEi>
+     140001553:	48 89 c1             	mov    rcx,rax
+     140001556:	48 8b 05 e3 2c 00 00 	mov    rax,QWORD PTR [rip+0x2ce3]        # 140004240 <.re
+fptr._ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_>
+     14000155d:	48 89 c2             	mov    rdx,rax
+     140001560:	e8 eb 00 00 00       	call   140001650 <_ZNSolsEPFRSoS_E>
+     140001565:	48 8d 45 e7          	lea    rax,[rbp-0x19]
+
+
