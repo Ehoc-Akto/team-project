@@ -1,0 +1,264 @@
+{
+  "analyzedAtUtc": "2026-12-02T12:36:03Z",
+  "analysisEnvironment": "Host Windows (static; not Sandbox)",
+  "sampleExecuted": false,
+  "sample": "suspicious-sample.exe",
+  "sizeBytes": 62414,
+  "sha256": "92832A113C1024715919498AF3C6AC9065861686D0FDA5E02AA0E1B26CF1E802",
+  "peSignature": "PE",
+  "machineHex": "0x8664",
+  "sectionCount": 16,
+  "optionalHeaderMagicHex": "0x020B",
+  "imageBaseHex": "0x0000000140000000",
+  "entryPointRvaHex": "0x00001490",
+  "entryPointVaHex": "0x0000000140001490",
+  "imports": [
+    {
+      "module": "ADVAPI32.dll",
+      "functions": [
+        "RegCloseKey",
+        "RegOpenKeyExA"
+      ]
+    },
+    {
+      "module": "KERNEL32.dll",
+      "functions": [
+        "CloseHandle",
+        "CreateFileA",
+        "GetLastError",
+        "SetUnhandledExceptionFilter",
+        "Sleep",
+        "VirtualProtect",
+        "VirtualQuery",
+        "WriteFile"
+      ]
+    },
+    {
+      "module": "api-ms-win-crt-environment-l1-1-0.dll",
+      "functions": [
+        "__p__environ"
+      ]
+    },
+    {
+      "module": "api-ms-win-crt-heap-l1-1-0.dll",
+      "functions": [
+        "_set_new_mode",
+        "malloc"
+      ]
+    },
+    {
+      "module": "api-ms-win-crt-locale-l1-1-0.dll",
+      "functions": [
+        "_configthreadlocale"
+      ]
+    },
+    {
+      "module": "api-ms-win-crt-math-l1-1-0.dll",
+      "functions": [
+        "__setusermatherr"
+      ]
+    },
+    {
+      "module": "api-ms-win-crt-private-l1-1-0.dll",
+      "functions": [
+        "memcpy"
+      ]
+    },
+    {
+      "module": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "functions": [
+        "__p___argc",
+        "__p___argv",
+        "_cexit",
+        "_configure_narrow_argv",
+        "_crt_atexit",
+        "_exit",
+        "_fpreset",
+        "_initialize_narrow_environment",
+        "_seh_filter_exe",
+        "_initterm",
+        "_initterm_e",
+        "_set_app_type",
+        "_set_invalid_parameter_handler",
+        "abort",
+        "exit"
+      ]
+    },
+    {
+      "module": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "functions": [
+        "__acrt_iob_func",
+        "__p__commode",
+        "__p__fmode",
+        "__stdio_common_vfprintf",
+        "fflush",
+        "setvbuf"
+      ]
+    },
+    {
+      "module": "api-ms-win-crt-string-l1-1-0.dll",
+      "functions": [
+        "strlen"
+      ]
+    },
+    {
+      "module": "libstdc++-6.dll",
+      "functions": [
+        "_ZNSolsEPFRSoS_E",
+        "_ZSt4cout",
+        "_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_",
+        "_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc"
+      ]
+    },
+    {
+      "module": "WINHTTP.dll",
+      "functions": [
+        "WinHttpCloseHandle",
+        "WinHttpOpen"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": ".text",
+      "virtualSize": 4320,
+      "virtualAddressHex": "0x00001000",
+      "rawSize": 4608,
+      "characteristicsHex": "0x60000020",
+      "rawPointer": 1536
+    },
+    {
+      "name": ".data",
+      "virtualSize": 128,
+      "virtualAddressHex": "0x00003000",
+      "rawSize": 512,
+      "characteristicsHex": "0xC0000040",
+      "rawPointer": 6144
+    },
+    {
+      "name": ".rdata",
+      "virtualSize": 2384,
+      "virtualAddressHex": "0x00004000",
+      "rawSize": 2560,
+      "characteristicsHex": "0x40000040",
+      "rawPointer": 6656
+    },
+    {
+      "name": ".pdata",
+      "virtualSize": 372,
+      "virtualAddressHex": "0x00005000",
+      "rawSize": 512,
+      "characteristicsHex": "0x40000040",
+      "rawPointer": 9216
+    },
+    {
+      "name": ".xdata",
+      "virtualSize": 268,
+      "virtualAddressHex": "0x00006000",
+      "rawSize": 512,
+      "characteristicsHex": "0x40000040",
+      "rawPointer": 9728
+    },
+    {
+      "name": ".bss",
+      "virtualSize": 256,
+      "virtualAddressHex": "0x00007000",
+      "rawSize": 0,
+      "characteristicsHex": "0xC0000080",
+      "rawPointer": 0
+    },
+    {
+      "name": ".idata",
+      "virtualSize": 2468,
+      "virtualAddressHex": "0x00008000",
+      "rawSize": 2560,
+      "characteristicsHex": "0x40000040",
+      "rawPointer": 10240
+    },
+    {
+      "name": ".rsrc",
+      "virtualSize": 800,
+      "virtualAddressHex": "0x00009000",
+      "rawSize": 1024,
+      "characteristicsHex": "0x40000040",
+      "rawPointer": 12800
+    },
+    {
+      "name": ".reloc",
+      "virtualSize": 72,
+      "virtualAddressHex": "0x0000A000",
+      "rawSize": 512,
+      "characteristicsHex": "0x42000040",
+      "rawPointer": 13824
+    },
+    {
+      "name": "/4",
+      "virtualSize": 48,
+      "virtualAddressHex": "0x0000B000",
+      "rawSize": 512,
+      "characteristicsHex": "0x42000040",
+      "rawPointer": 14336
+    },
+    {
+      "name": "/19",
+      "virtualSize": 13654,
+      "virtualAddressHex": "0x0000C000",
+      "rawSize": 13824,
+      "characteristicsHex": "0x42000040",
+      "rawPointer": 14848
+    },
+    {
+      "name": "/31",
+      "virtualSize": 1451,
+      "virtualAddressHex": "0x00010000",
+      "rawSize": 1536,
+      "characteristicsHex": "0x42000040",
+      "rawPointer": 28672
+    },
+    {
+      "name": "/45",
+      "virtualSize": 471,
+      "virtualAddressHex": "0x00011000",
+      "rawSize": 512,
+      "characteristicsHex": "0x42000040",
+      "rawPointer": 30208
+    },
+    {
+      "name": "/57",
+      "virtualSize": 184,
+      "virtualAddressHex": "0x00012000",
+      "rawSize": 512,
+      "characteristicsHex": "0x42000040",
+      "rawPointer": 30720
+    },
+    {
+      "name": "/70",
+      "virtualSize": 115,
+      "virtualAddressHex": "0x00013000",
+      "rawSize": 512,
+      "characteristicsHex": "0x42000040",
+      "rawPointer": 31232
+    },
+    {
+      "name": "/81",
+      "virtualSize": 937,
+      "virtualAddressHex": "0x00014000",
+      "rawSize": 1024,
+      "characteristicsHex": "0x42000040",
+      "rawPointer": 31744
+    }
+  ],
+  "markerStringsFound": [
+    "network.example.invalid",
+    "Software\\ByteAI\\StaticAnalysis",
+    "C:\\Temp\\byteai-static-analysis.txt",
+    "Safe static-analysis marker. No network activity.",
+    "WinHttpOpen",
+    "WinHttpCloseHandle",
+    "RegOpenKeyExA",
+    "RegCloseKey",
+    "CreateFileA",
+    "WriteFile",
+    "CloseHandle"
+  ]
+}
